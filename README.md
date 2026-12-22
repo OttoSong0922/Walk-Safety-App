@@ -11,7 +11,15 @@
 - **[최신 APK 바로 다운로드 (`BoHaengAnjeon_latest.apk`)](https://github.com/OttoSong0922/Walk-Safety-App/releases/latest/download/BoHaengAnjeon_latest.apk)**
 - **[최신 릴리즈 페이지 보기 (버전 이력 · 매뉴얼 · 개발자 로그)](https://github.com/OttoSong0922/Walk-Safety-App/releases/latest)**
 
-*(위 링크는 항상 가장 최신 버전을 가리키므로, 새 버전이 올라와도 같은 주소로 바로 업데이트할 수 있습니다.)*
+*(위 링크와 아래 QR코드는 항상 가장 최신 버전을 가리키므로, 새 버전이 올라와도 같은 주소·QR로 계속 업데이트할 수 있습니다.)*
+
+### 휴대폰 카메라 스캔용 다운로드 QR코드
+
+| ① 안내 페이지 QR (추천) | ② 클릭 즉시 APK 다운로드 QR |
+| :---: | :---: |
+| <img src="assets/qr-guide-page.png" alt="보행안전 APP 안내 페이지 QR" width="240" /> | <img src="assets/qr-direct-download.png" alt="보행안전 APP 즉시 다운로드 QR" width="240" /> |
+| 스캔 후 설치 안내 확인 및 다운로드 | 스캔 후 링크 클릭 시 최신 APK 바로 다운로드 |
+| [고화질 QR 이미지 저장](assets/qr-guide-page.png) | [고화질 QR 이미지 저장](assets/qr-direct-download.png) |
 
 ---
 
