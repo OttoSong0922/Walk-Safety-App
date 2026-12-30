@@ -1,0 +1,8 @@
+{
+  "latestVersionCode": 21,
+  "latestVersionName": "0.1.20",
+  "apkUrl": "https://github.com/OttoSong0922/Walk-Safety-App/releases/latest/download/BoHaengAnjeon_latest.apk",
+  "releasePageUrl": "https://github.com/OttoSong0922/Walk-Safety-App/releases/latest",
+  "sha256": "017D65591C9F9036755CF254A9F031651901621FB506A0BB60C0C3B21A0AD6AA",
+  "releaseNotes": "사용자 이상동작 간편 기록(로그·알람이력·센서/MDM/차량 상태 ZIP 진단 패키지 저장·공유) 및 베타 자동 업데이트 적용"
+}
